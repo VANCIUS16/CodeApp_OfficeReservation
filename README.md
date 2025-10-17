@@ -1,3 +1,5 @@
+# THIS IS NOT THE ORIGINAL APLICATION, THIS REPOSITORY IS FOR LEARNING PURPOSES
+
 # 🌟 FluentSample - Power Apps Code Apps Template
 
 A comprehensive Power Apps Code Apps template showcasing Fluent UI components, navigation patterns, and connector integrations. Built with GitHub Copilot and designed as a learning resource for developers.
