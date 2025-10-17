@@ -1,0 +1,12 @@
+{
+  "appId": "",
+  "appDisplayName": "Office Reservation App",
+  "description": null,
+  "environmentId": "1c9aa586-80d1-e080-aa8e-4abbda7ec153",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "logoPath": "Default",
+  "localAppUrl": "http://localhost:3000/",
+  "connectionReferences": {},
+  "databaseReferences": {}
+}
